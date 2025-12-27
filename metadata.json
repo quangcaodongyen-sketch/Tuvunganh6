@@ -1,0 +1,7 @@
+{
+  "name": "Từ vựng Anh 6",
+  "description": "An interactive and engaging quiz app designed for Grade 6 students to practice for their Semester 1 English exam based on the Global Success curriculum.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
